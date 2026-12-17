@@ -57,6 +57,7 @@ Open with `firefox /home/kali/recon/report.html`.
 | Report: `No such file or directory` | output folder missing | `shell mkdir -p /home/kali/recon` |
 | `bing_domain_web` returns nothing | scraper broken by Bing changes | use CT-based modules instead |
 | `run` hit the wrong module | prompt shows the loaded module | check the prompt before `run` |
+| `dig` times out to 10.0.2.3 | VirtualBox NAT resolver not answering | `nmcli connection modify "Wired connection 1" ipv4.dns "1.1.1.1 8.8.8.8" ipv4.ignore-auto-dns yes`, then `nmcli connection up "Wired connection 1"` |
 
 ## Notes
 
