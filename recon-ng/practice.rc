@@ -1,0 +1,23 @@
+# practice.rc - reproducible Recon-ng run (passive modules only)
+# Run:  recon-ng -r recon-ng/practice.rc
+# Only use domains you own or have written permission to test.
+workspaces create practice
+options set TIMEOUT 30
+db insert domains h4cker.org~
+modules load recon/domains-hosts/hackertarget
+run
+modules load recon/domains-hosts/netcraft
+run
+modules load recon/domains-hosts/mx_spf_ip
+run
+modules load recon/domains-hosts/certificate_transparency
+run
+modules load recon/hosts-hosts/resolve
+run
+modules load reporting/html
+options set CREATOR Firdaws
+options set CUSTOMER Practice
+options set FILENAME /home/kali/recon/report.html
+run
+show hosts
+exit
