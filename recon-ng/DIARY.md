@@ -79,4 +79,4 @@ Open with `firefox /home/kali/recon/report.html`.
 - certificate_transparency worked for h4cker.org: 1570 raw hits, only github.h4cker.org and www.h4cker.org were new
 - resolve: apex h4cker.org maps to GitHub Pages IPs 185.199.108-111.153; the two new hosts had no A record (check CNAMEs with dig)
 - mx_spf_ip leaves empty host rows; remove with `db delete hosts <rowid>`
-- github.h4cker.org / www.h4cker.org: checked with dig @8.8.8.8 (result: <NXDOMAIN or no record>), not a takeover candidate
+- github.h4cker.org / www.h4cker.org: checked with dig @8.8.8.8 (result: NXDOMAIN), not a takeover candidate
