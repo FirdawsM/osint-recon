@@ -74,3 +74,8 @@ Open with `firefox /home/kali/recon/report.html`.
 - certificate_transparency: worked after TIMEOUT 30 for example.com; failed for h4cker.org
 - ssl_san and whois_pocs (h4cker.org): non-JSON errors
 - Report generated: 25 hosts, 37 contacts (contacts were placeholder noise)
+
+### 2026-12-17 (later) - practice rerun
+- certificate_transparency worked for h4cker.org: 1570 raw hits, only github.h4cker.org and www.h4cker.org were new
+- resolve: apex h4cker.org maps to GitHub Pages IPs 185.199.108-111.153; the two new hosts had no A record (check CNAMEs with dig)
+- mx_spf_ip leaves empty host rows; remove with `db delete hosts <rowid>`

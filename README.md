@@ -252,6 +252,17 @@ Before running it:
 
 The confirmation prompt is an additional safeguard, not a substitute for authorisation.
 
+## ◈ Extended Tool: Recon-ng
+
+Recon-ng complements `osint.sh` with a maintained framework, a per-target workspace database, and HTML/CSV reporting. Use only passive modules unless the Rules of Engagement permit more.
+
+| File | Purpose |
+|:--|:--|
+| `recon-ng/DIARY.md` | Commands, fixes, and a dated session log |
+| `recon-ng/practice.rc` | Reproducible passive run: `recon-ng -r ~/osint-recon/recon-ng/practice.rc` |
+
+Run it against a domain you own or are authorised to test. Results from small or reserved domains (such as `example.com`) can be noisy, so validate before reporting.
+
 ## ◈ Known Limitations
 
 ### DNS resolution
